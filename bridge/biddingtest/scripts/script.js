@@ -9,11 +9,6 @@ class Question {
   }
 }
 var Q = [];
-Q[0] = new Question(1, "MR", "♤A93 ♡K ♢QT932 ♧JT86", ["- - 1H P", "?"], "1n");
-Q[1] = new Question(2, "1o1", "♤K65 ♡A54 ♢J6 ♧KJ943", ["1C P 1S P", "?"], "1n");
-Q[2] = new Question(3, "1o1", "♤AQ76 ♡Q2 ♢J94 ♧AJ64", ['1C P 1H P', '?'], "1s");
-Q[3] = new Question(4, "1o1", "♤A7 ♡AKJ42 ♢K87 ♧KT7", ['1H P 1S P', '?'], "2n");
-Q[4] = new Question(5, "1o1", "♤J ♡AJ5 ♢Q9765 ♧A983", ['1D P 1S P', '?'], "2c");
 
 //標記用5
 
@@ -59,7 +54,22 @@ function printQuestion() {
   return;
 }
 
-menu();
+async function init() {
+  cmdInput.disabled = true;
+
+  try {
+    Q = await loadQuestions("./question/questions.json");
+
+    cmdInput.disabled = false;
+    cmdInput.focus();
+    menu();
+  } catch (error) {
+    printLine("題庫載入失敗");
+    console.error(error);
+  }
+}
+
+init();
 
 cmdInput.addEventListener('keydown', function(e) {
   if (e.key === 'Enter') {
