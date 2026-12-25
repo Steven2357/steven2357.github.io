@@ -15,8 +15,24 @@ Q[2] = new Question(3, "1o1", "♤AQ76 ♡Q2 ♢J94 ♧AJ64", ['1C P 1H P', '?']
 Q[3] = new Question(4, "1o1", "♤A7 ♡AKJ42 ♢K87 ♧KT7", ['1H P 1S P', '?'], "2n");
 Q[4] = new Question(5, "1o1", "♤J ♡AJ5 ♢Q9765 ♧A983", ['1D P 1S P', '?'], "2c");
 Q[5] = new Question(6, "lead", "♤K2 ♡9754 ♢8753 ♧KT5", ['- 1D P 1S', 'P 3S P 4S', 'AP'], "c5");
+Q[6] = new Question(7, "lead", "♤Q965 ♡T764 ♢K765 ♧3", ['- - - 1N', 'P 6N AP'], "h7");
+Q[7] = new Question(8, "lead", "♤Q843 ♡J962 ♢72 ♧Q42", ['- - - 1N', 'P 2C P 2H', 'P 4N P 6N', 'AP'], "d7");
+Q[8] = new Question(9, "lead", "♤7643 ♡8432 ♢Q75 ♧82", ['- - - 1S', 'P 2H P 2N', 'P 6N AP'], "d5");
+Q[9] = new Question(10, "lead", "♤AT92 ♡K732 ♢T9 ♧T92", ['- - - 1N', 'P 4N P 6N', 'AP'], "ct");
+Q[10] = new Question(11, "lead", "♤JT96 ♡874 ♢73 ♧T542", ['- - - 2N', 'P 3D P 3H', 'P 4N P 6N','AP'], "sj");
+Q[11] = new Question(12, "lead", "♤A ♡AQT95 ♢KQ2 ♧7532", ['- - - 1N', 'P 3N AP'], "ha");
+Q[12] = new Question(13, "lead", "♤A32 ♡32 ♢QJT98 ♧432", ['- - - 3N', 'AP'], "sa");
+Q[13] = new Question(14, "lead", "♤T9764 ♡T43 ♢QT7 ♧T2", ['- - - 1D', 'P 2C P 2N', 'P 6N AP'], "st");
+Q[14] = new Question(15, "lead", "♤A54 ♡6 ♢T98765 ♧764", ['- - 4S 5H', '5S 6H X AP'], "dt");
+Q[15] = new Question(16, "lead", "♤752 ♡874 ♢J763 ♧K83", ['- - - 3S', 'P 4S AP'], "c3");
+Q[16] = new Question(17, "lead", "♤QT ♡AK5 ♢9853 ♧J842", ['- - - 1N', 'P 2C P 2D', 'P 3N AP'], "ha");
+Q[17] = new Question(18, "lead", "♤AQ72 ♡8 ♢A62 ♧QJ643", ['- - - 1C', 'P 1H P 1S', 'P 4S AP'], "cq");
+Q[18] = new Question(19, "lead", "♤AT52 ♡86542 ♢95 ♧83", ['- - - 1N', 'P 6N AP'], "h6");
+Q[19] = new Question(20, "lead", "♤AQT7 ♡KQ95 ♢QT82 ♧6", ['- - - 1C', 'X AP'], "c6");
+Q[20] = new Question(21, "lead", "♤832 ♡QJT72 ♢A875 ♧2", ['- - - 1S', 'P 2S P 4S', 'AP'], "c2");
+Q[21] = new Question(22, "lead", "♤86 ♡982 ♢AK73 ♧8542", ['- 1C 1S 2H', 'P 4H AP'], "da");
 
-//標記用6
+//標記用24
 
 var Qu = [];
 
@@ -139,7 +155,7 @@ cmdInput.addEventListener('keydown', function(e) {
         correct = correct + 1;
       }
       else {
-        printLine(`${trashtalk[Math.floor(Math.random() * trashtalk.length)]}答案是${Qu[x].answer}`);
+        printLine(`${trashtalk[Math.floor(Math.random() * trashtalk.length)]}答案是${Qu[x].answer.toUpperCase()}`);
         combo = 0;
         wrong = wrong + 1;
       }
