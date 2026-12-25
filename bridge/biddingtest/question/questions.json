@@ -1,0 +1,72 @@
+[
+  {
+    "index": 1,
+    "category": "MR",
+    "hand": {
+      "S": "A93",
+      "H": "K",
+      "D": "QT932",
+      "C": "JT86"
+    },
+    "bidding": [
+        ["-", "-", "1H", "P"]
+    ],
+    "answer": "1N"
+  },
+  {
+    "index": 2,
+    "category": "1o1",
+    "hand": {
+      "S": "K65",
+      "H": "A54",
+      "D": "J6",
+      "C": "KJ943"
+    },
+    "bidding": [
+        ["1C", "P", "1S", "P"]
+    ],
+    "answer": "1N"
+  },
+  {
+    "index": 3,
+    "category": "1o1",
+    "hand": {
+      "S": "AQ76",
+      "H": "Q2",
+      "D": "J94",
+      "C": "AJ64"
+    },
+    "bidding": [
+        ["1C", "P", "1H", "P"]
+    ],
+    "answer": "1S"
+  },
+  {
+    "index": 4,
+    "category": "1o1",
+    "hand": {
+      "S": "A7",
+      "H": "AKJ42",
+      "D": "K87",
+      "C": "KT7"
+    },
+    "bidding": [
+        ["1H", "P", "1S", "P"]
+    ],
+    "answer": "2N"
+  },
+  {
+    "index": 5,
+    "category": "1o1",
+    "hand": {
+      "S": "J",
+      "H": "AJ5",
+      "D": "Q9765",
+      "C": "A983"
+    },
+    "bidding": [
+        ["1D", "P", "1S", "P"]
+    ],
+    "answer": "2C"
+  }
+]
