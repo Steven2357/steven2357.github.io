@@ -59,6 +59,7 @@ Q[46] = new Question(47, "lead", "♤JT95 ♡A72 ♢8 ♧T8743", ['- - - 1H', 'P
 Q[47] = new Question(48, "lead", "♤743 ♡KJ52 ♢84 ♧QT96", ['- - - 1N', 'P 2C P 2S', 'P 4S AP'], "d8");
 Q[48] = new Question(49, "lead", "♤T863 ♡J2 ♢AQ98 ♧954", ['- 1C P 2N', 'P 3N AP'], "s8");
 Q[49] = new Question(50, "lead", "♤K74 ♡54 ♢T9873 ♧A62", ['- 1C P 1H', 'P 3C P 3H', 'P 4H P 4N', 'P 5D P 6H', 'AP'], "s4");
+Q[50] = new Question(51, "lead", "♤Q85 ♡542 ♢Q86 ♧AQJ3", ['- - - 1D', 'P 1S P 2H', 'P 2S P 3H', 'P 4D P 5D', 'AP'], "ca");
 
 //標記用
 
